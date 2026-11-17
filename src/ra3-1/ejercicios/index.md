@@ -16,6 +16,18 @@ Las tres prácticas construyen, paso a paso, un **mini sitio web** para una empr
 | [P2 · Hoja de estilo y plantilla](./p2-css-plantilla) | Ventajas del CSS, hoja externa, maquetación adaptable, plantilla | e, f, g |
 | [P3 · Mini sitio y comparativa](./p3-sitio-comparativa) | Sitio de 4 páginas, lenguajes de marcas, HTML vs HTML5 | a, d, e, g |
 
+::: info-box 🧪 Simulacro de examen
+Cuando termines la P3, practica con el [simulacro de examen del RA3.1 y el RA5](./simulacro): misma estructura, duración y criterios que el examen. Su parte práctica consiste en **modificar tu mini sitio de la P3**, así que tenlo a mano.
+:::
+
+## Soluciones
+
+Se publican después de la fecha de entrega de cada práctica.
+
+| Práctica | Solución |
+|----------|----------|
+| P1 · Documento HTML5 semántico | [Solución P1](./soluciones/p1-solucion) |
+
 ::: tip-box Ejercicios guiados
 El apartado [6. Ampliación: HTML5 y CSS3 paso a paso](../contenidos/6-ampliacion-html5-css3) incluye dos ejercicios guiados (un blog y la página de un curso) que puedes hacer como entrenamiento antes de la P2.
 :::

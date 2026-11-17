@@ -18,6 +18,10 @@ aside: true
 Los criterios de evaluación del RA5 se centran en las aplicaciones web de escritorio (P3). Las P1 y P2 trabajan los contenidos de Internet y servidores web sobre los que se apoya la P3: se califican con la misma escala 0-4, necesitan al menos el **nivel 2** para que se corrija la P3 y su calidad se tiene en cuenta en el **nivel 4** ("coherente con el resto del proyecto") de cada criterio.
 :::
 
+::: info-box 🧪 Simulacro de examen
+El [simulacro de examen del RA3.1 y el RA5](/ra3-1/ejercicios/simulacro) incluye 10 preguntas tipo test de esta unidad.
+:::
+
 ## Cómo se evalúa
 
 | Nivel | Descripción | Nota |

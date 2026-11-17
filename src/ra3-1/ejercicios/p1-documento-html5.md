@@ -58,3 +58,7 @@ ZIP con `index.html` y recursos + PDF con el análisis de la página real, una t
 | **b)** Estructura de un documento HTML y sus secciones | No entregado | Faltan secciones (`head` incompleto, sin estructura semántica) o análisis superficial | Análisis de la web real con esquema y página con `head` completo y estructura semántica completa | Además justifica la elección de cada etiqueta estructural y de cada metadato | Además compara de forma razonada la estructura de la web real con la suya y lo presenta con claridad |
 | **c)** Funcionalidad de etiquetas y atributos | No entregado | Faltan elementos esenciales o se usan de forma incorrecta (tablas para maquetar, imágenes sin `alt`) | Todos los elementos pedidos, bien usados, con la tabla de 15 etiquetas y 10 atributos | Además explica por qué cada etiqueta es la adecuada (semántica, accesibilidad) | Además el contenido es coherente con la entidad elegida y el código es limpio y comentado |
 | **e)** Herramientas de creación de documentos web | No entregado | No valida o quedan errores sin explicar | VS Code con Emmet, validación sin errores y revisión de accesibilidad | Además documenta los errores encontrados y su corrección | Además usa las herramientas con soltura y describe su flujo de trabajo de forma clara |
+
+::: tip-box Solución modelo
+Ya puedes consultar la [solución de la P1](./soluciones/p1-solucion) para comparar con tu entrega.
+:::

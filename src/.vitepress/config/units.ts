@@ -127,6 +127,14 @@ const sidebarRA31: DefaultTheme.SidebarItem[] = [
       { text: 'P1 · Documento HTML5 semántico', link: '/ejercicios/p1-documento-html5' },
       { text: 'P2 · Hoja de estilo y plantilla', link: '/ejercicios/p2-css-plantilla' },
       { text: 'P3 · Mini sitio y comparativa', link: '/ejercicios/p3-sitio-comparativa' },
+      { text: '🧪 Simulacro de examen (RA3.1 y RA5)', link: '/ejercicios/simulacro' },
+    ]
+  },
+  {
+    text: '🔑 Soluciones',
+    collapsed: true,
+    items: [
+      { text: 'Solución P1', link: '/ejercicios/soluciones/p1-solucion' },
     ]
   },
 ]
