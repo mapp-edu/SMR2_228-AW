@@ -1,0 +1,56 @@
+/* Presentación de reescrita.html: sustituye a FONT, BGCOLOR, CENTER,
+   WIDTH, ALIGN, BORDER, CELLPADDING, SPACER.GIF y MARQUEE del original. */
+:root {
+  --primario: #0B4F6C;
+  --texto: #1F2A30;
+  --suave: #E3ECEF;
+  --acento: #F2A541;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas: "cabecera" "menu" "principal" "pie";
+  max-width: 60rem;                 /* antes: TABLE WIDTH="780" fijo */
+  margin: 0 auto;                   /* antes: CENTER */
+  font-family: Verdana, Arial, sans-serif;   /* antes: FONT FACE */
+  color: var(--texto);
+  background-color: #FFFFFF;        /* antes: BODY BGCOLOR */
+}
+
+header { grid-area: cabecera; display: flex; align-items: center; gap: 1rem; padding: 1rem; background-color: var(--primario); }
+.marca { margin: 0; font-size: 1.8rem; font-weight: 700; color: #FFFFFF; }
+
+nav { grid-area: menu; background-color: var(--suave); }
+nav ul { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0; padding: 0.5rem; list-style: none; }
+nav a { display: block; padding: 0.4rem 0.8rem; font-weight: 700; color: var(--primario); }
+
+main { grid-area: principal; padding: 0 1rem; }
+h1 { color: var(--primario); font-size: 1.6rem; }   /* antes: FONT SIZE="4" COLOR */
+
+.oferta {                           /* antes: MARQUEE amarillo con texto rojo */
+  padding: 0.5rem 1rem;
+  border-left: 6px solid var(--acento);
+  background-color: #FFF4E0;
+}
+
+table { width: 100%; border-collapse: collapse; margin-bottom: 1rem; }
+caption { font-weight: 700; text-align: left; padding: 0.5rem 0; }
+th, td { padding: 0.4rem 0.6rem; border: 1px solid var(--primario); }
+thead th { background-color: var(--primario); color: #FFFFFF; text-align: left; }
+td:last-child { text-align: right; }                 /* antes: TD ALIGN="right" */
+tbody tr:nth-child(even) { background-color: var(--suave); }  /* antes: TR BGCOLOR */
+
+video { max-width: 100%; height: auto; }
+
+footer { grid-area: pie; padding: 0.5rem 1rem; background-color: var(--primario); color: #FFFFFF; text-align: center; }
+
+@media (min-width: 48rem) {
+  body {
+    grid-template-columns: 12rem minmax(0, 1fr);
+    grid-template-areas: "cabecera cabecera" "menu principal" "pie pie";
+  }
+  nav ul { flex-direction: column; }   /* menú lateral como el original */
+}

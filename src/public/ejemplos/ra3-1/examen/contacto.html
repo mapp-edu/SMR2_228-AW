@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<!-- P3 · Sitio TecnoTaller Turia · página generada a partir de plantilla.html (P2) -->
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto y cita previa · TecnoTaller Turia</title>
+  <meta name="description" content="Pide cita en TecnoTaller Turia: formulario de contacto, dirección, teléfono y correo.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <!-- Canal RSS del sitio: los navegadores y lectores de noticias lo detectan -->
+  <link rel="alternate" type="application/rss+xml" title="Noticias de TecnoTaller Turia" href="noticias.xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,700;1,400&amp;display=swap">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html">
+      <img src="img/logo.svg" alt="TecnoTaller Turia, ir a la página de inicio" width="64" height="64">
+    </a>
+    <h1>Contacto y cita previa</h1>
+    <p class="lema">Reparamos tu ordenador sin sorpresas en la factura.</p>
+  </header>
+
+  <nav aria-label="Menú principal">
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="servicios.html">Servicios</a></li>
+      <li><a href="faq.html">Preguntas frecuentes</a></li>
+      <li><a href="galeria.html">Galería</a></li>
+      <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="contacto">
+      <h2>Pide cita</h2>
+      <!-- action="#": aún no hay servidor que procese el formulario (se verá en el RA3.2) -->
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Tus datos</legend>
+          <p>
+            <label for="nombre">Nombre y apellidos</label>
+            <input type="text" id="nombre" name="nombre" required autocomplete="name">
+          </p>
+          <p>
+            <label for="correo">Correo electrónico</label>
+            <input type="email" id="correo" name="correo" required autocomplete="email">
+          </p>
+          <p>
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" name="telefono" required
+                   pattern="[6-9][0-9]{8}" title="9 cifras, sin espacios. Ejemplo: 612345678"
+                   autocomplete="tel">
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Tu equipo</legend>
+          <p>
+            <label for="equipo">Tipo de equipo</label>
+            <select id="equipo" name="equipo" required>
+              <option value="">— Elige una opción —</option>
+              <option value="sobremesa">Ordenador de sobremesa</option>
+              <option value="portatil">Portátil</option>
+              <option value="router">Router o red doméstica</option>
+              <option value="otro">Otro</option>
+            </select>
+          </p>
+          <p>
+            <label for="fecha">Fecha preferida</label>
+            <input type="date" id="fecha" name="fecha" min="2026-10-01" required>
+          </p>
+          <fieldset>
+            <legend>¿Dónde lo reparamos?</legend>
+            <input type="radio" id="en-taller" name="lugar" value="taller" checked>
+            <label for="en-taller">En el taller</label>
+            <input type="radio" id="domicilio" name="lugar" value="domicilio">
+            <label for="domicilio">A domicilio (+15 €)</label>
+          </fieldset>
+          <p>
+            <label for="averia">Describe la avería</label>
+            <textarea id="averia" name="averia" rows="4" cols="40" maxlength="500"></textarea>
+          </p>
+        </fieldset>
+
+        <p>
+          <input type="checkbox" id="privacidad" name="privacidad" required>
+          <label for="privacidad">He leído y acepto la <a href="aviso-legal.html">política de privacidad</a></label>
+        </p>
+        <p>
+          <button type="submit">Enviar solicitud</button>
+          <button type="reset">Borrar</button>
+        </p>
+      </form>
+    </section>
+
+    <section>
+      <h2>Dónde estamos</h2>
+      <address>
+        Calle del Ejemplo, 12 · 46000 València<br>
+        Teléfono: <a href="tel:+34600000000">600 000 000</a><br>
+        Correo: <a href="mailto:hola@tecnotaller.example?subject=Consulta%20desde%20la%20web">hola@tecnotaller.example</a>
+      </address>
+    </section>
+  </main>
+
+  <aside>
+    <h2>Horario</h2>
+    <p>De lunes a viernes, de 9:30 a 14:00 y de 17:00 a 20:00.</p>
+    <p>
+      <a href="noticias.xml" type="application/rss+xml">Suscríbete a nuestras noticias (RSS)</a>
+    </p>
+    <p>
+      Consejos de seguridad para tus equipos en la
+      <a href="https://www.incibe.es/ciudadania" target="_blank" rel="noopener">Oficina de Seguridad del Internauta (se abre en una pestaña nueva)</a>.
+    </p>
+  </aside>
+
+  <footer>
+    <address>
+      TecnoTaller Turia · Calle del Ejemplo, 12 · 46000 València<br>
+      <a href="mailto:hola@tecnotaller.example">hola@tecnotaller.example</a>
+    </address>
+    <p><a href="aviso-legal.html">Aviso legal y privacidad</a></p>
+    <p><small>© 2026 TecnoTaller Turia. Entidad ficticia creada para la práctica.</small></p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<!-- P3 · Sitio TecnoTaller Turia · página generada a partir de plantilla.html (P2) -->
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galería · TecnoTaller Turia</title>
+  <meta name="description" content="Imágenes y vídeo de nuestro taller: recepción de equipos, limpiezas, cambios a SSD y redes.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <!-- Canal RSS del sitio: los navegadores y lectores de noticias lo detectan -->
+  <link rel="alternate" type="application/rss+xml" title="Noticias de TecnoTaller Turia" href="noticias.xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,700;1,400&amp;display=swap">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html">
+      <img src="img/logo.svg" alt="TecnoTaller Turia, ir a la página de inicio" width="64" height="64">
+    </a>
+    <h1>Galería</h1>
+    <p class="lema">Reparamos tu ordenador sin sorpresas en la factura.</p>
+  </header>
+
+  <nav aria-label="Menú principal">
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="servicios.html">Servicios</a></li>
+      <li><a href="faq.html">Preguntas frecuentes</a></li>
+      <li><a href="galeria.html" aria-current="page">Galería</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Nuestro trabajo en imágenes</h2>
+      <ul class="galeria">
+        <li>
+          <figure>
+            <img src="img/galeria/recepcion.svg" alt="Mostrador de recepción con un equipo de sobremesa y una caja de componentes" width="320" height="200" loading="lazy">
+            <figcaption>Recepción: cada equipo se etiqueta al entrar.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="img/galeria/limpieza-antes.svg" alt="Ventilador de un portátil cubierto de polvo" width="320" height="200" loading="lazy">
+            <figcaption>Antes de la limpieza: el polvo tapa el ventilador.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="img/galeria/limpieza-despues.svg" alt="El mismo ventilador limpio, con las aspas visibles" width="320" height="200" loading="lazy">
+            <figcaption>Después de la limpieza: el aire vuelve a circular.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="img/galeria/ssd.svg" alt="Unidad SSD lista para instalar" width="320" height="200" loading="lazy">
+            <figcaption>Una unidad SSD multiplica la velocidad de arranque.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="img/galeria/pasta-termica.svg" alt="Procesador con una gota de pasta térmica nueva en el centro" width="320" height="200" loading="lazy">
+            <figcaption>Cambio de pasta térmica en un procesador.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="img/galeria/red.svg" alt="Router doméstico con el símbolo de cobertura Wi-Fi" width="320" height="200" loading="lazy">
+            <figcaption>Configuración de una red doméstica.</figcaption>
+          </figure>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Conoce el taller en 10 segundos</h2>
+      <video controls width="640" height="360" preload="metadata" poster="img/poster.svg">
+        <source src="media/presentacion.mp4" type="video/mp4">
+        <track kind="captions" src="media/presentacion.vtt" srclang="es" label="Español" default>
+        Tu navegador no puede reproducir el vídeo.
+        <a href="media/presentacion.mp4">Descárgalo aquí</a>.
+      </video>
+    </section>
+  </main>
+
+  <aside>
+    <h2>Horario</h2>
+    <p>De lunes a viernes, de 9:30 a 14:00 y de 17:00 a 20:00.</p>
+    <p>
+      <a href="noticias.xml" type="application/rss+xml">Suscríbete a nuestras noticias (RSS)</a>
+    </p>
+    <p>
+      Consejos de seguridad para tus equipos en la
+      <a href="https://www.incibe.es/ciudadania" target="_blank" rel="noopener">Oficina de Seguridad del Internauta (se abre en una pestaña nueva)</a>.
+    </p>
+  </aside>
+
+  <footer>
+    <address>
+      TecnoTaller Turia · Calle del Ejemplo, 12 · 46000 València<br>
+      <a href="mailto:hola@tecnotaller.example">hola@tecnotaller.example</a>
+    </address>
+    <p><a href="aviso-legal.html">Aviso legal y privacidad</a></p>
+    <p><small>© 2026 TecnoTaller Turia. Entidad ficticia creada para la práctica.</small></p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<!-- P3 · Sitio TecnoTaller Turia · EXAMEN · página nueva (faq.html) creada a partir de la plantilla -->
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Preguntas frecuentes · TecnoTaller Turia</title>
+  <meta name="description" content="Respuestas sobre plazos de reparación, presupuestos, recogida a domicilio y horario de TecnoTaller Turia, con opiniones de clientes.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <!-- Canal RSS del sitio: los navegadores y lectores de noticias lo detectan -->
+  <link rel="alternate" type="application/rss+xml" title="Noticias de TecnoTaller Turia" href="noticias.xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,700;1,400&amp;display=swap">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html">
+      <img src="img/logo.svg" alt="TecnoTaller Turia, ir a la página de inicio" width="64" height="64">
+    </a>
+    <h1 id="arriba">Preguntas frecuentes</h1>
+    <p class="lema">Reparamos tu ordenador sin sorpresas en la factura.</p>
+  </header>
+
+  <nav aria-label="Menú principal">
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="servicios.html">Servicios</a></li>
+      <li><a href="faq.html" aria-current="page">Preguntas frecuentes</a></li>
+      <li><a href="galeria.html">Galería</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <main class="faq">
+    <!-- Índice interno: un segundo bloque de navegación con su propia etiqueta -->
+    <nav class="indice" aria-label="Índice de la página">
+      <h2>En esta página</h2>
+      <ul>
+        <li><a href="#reparaciones">Reparaciones</a></li>
+        <li><a href="#presupuestos">Presupuestos y pago</a></li>
+        <li><a href="#recogida">Recogida a domicilio</a></li>
+        <li><a href="#horario">Horario</a></li>
+        <li><a href="#opiniones">Opiniones</a></li>
+        <li><a href="#pregunta">Envía tu pregunta</a></li>
+      </ul>
+    </nav>
+
+    <div class="faq-contenido">
+      <section id="reparaciones">
+        <h2>Reparaciones</h2>
+        <!-- details/summary: desplegable nativo de HTML5, sin JavaScript -->
+        <details open>
+          <summary>¿Cuánto tarda una reparación?</summary>
+          <p>Normalmente entre <strong>2 y 5 días laborables</strong>. Si hay que pedir una pieza, te avisamos antes con el plazo exacto.</p>
+        </details>
+        <details>
+          <summary>¿Perderé mis datos?</summary>
+          <p>No, si podemos evitarlo: antes de cualquier intervención en el disco hacemos una <strong>copia de seguridad</strong> de tus documentos.</p>
+        </details>
+        <details>
+          <summary>¿Qué significan algunas palabras del presupuesto?</summary>
+          <dl>
+            <dt><abbr title="Solid State Drive">SSD</abbr></dt>
+            <dd>Disco de estado sólido, sin piezas móviles: mucho más rápido que un disco duro tradicional.</dd>
+            <dt><abbr title="Unified Extensible Firmware Interface">UEFI</abbr></dt>
+            <dd>Firmware que arranca el equipo; sustituye a la antigua BIOS.</dd>
+            <dt><abbr title="Random Access Memory">RAM</abbr></dt>
+            <dd>Memoria de trabajo: con más RAM puedes tener más programas abiertos a la vez.</dd>
+          </dl>
+        </details>
+      </section>
+
+      <section id="presupuestos">
+        <h2>Presupuestos y pago</h2>
+        <details>
+          <summary>¿Hacéis presupuesto gratis?</summary>
+          <p>Sí: el diagnóstico es <strong>gratuito si aceptas la reparación</strong>. Si no la aceptas, cobramos 15 € por el diagnóstico.</p>
+        </details>
+        <details>
+          <summary>¿Los precios incluyen impuestos?</summary>
+          <p>Sí, todos los precios de la web incluyen el <abbr title="Impuesto sobre el Valor Añadido">IVA</abbr>.</p>
+        </details>
+      </section>
+
+      <!-- TAREA 3 · Fragmento de 2004 reescrito en HTML5:
+           <a name> → atributo id (en el h1 de la cabecera);
+           div/font/b/u centrado → h2 + CSS; pregunta en <b> + <br> → details/summary;
+           <marquee> (no estándar) → párrafo destacado con <mark>;
+           imagen-flecha sin alt → enlace de texto -->
+      <section id="recogida">
+        <h2>Recogida a domicilio</h2>
+        <details open>
+          <summary>¿Recogéis a domicilio?</summary>
+          <p class="novedad"><mark>Novedad:</mark> recogida a domicilio en toda la ciudad.</p>
+        </details>
+      </section>
+
+      <section id="horario">
+        <h2>Horario</h2>
+        <table>
+          <caption>Horario de atención al público</caption>
+          <thead>
+            <tr>
+              <th scope="col">Días</th>
+              <th scope="col">Turno</th>
+              <th scope="col">Horas</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row" rowspan="2">Lunes a viernes</th>
+              <td>Mañana</td>
+              <td>9:30 – 14:00</td>
+            </tr>
+            <tr>
+              <td>Tarde</td>
+              <td>17:00 – 20:00</td>
+            </tr>
+            <tr>
+              <th scope="row">Sábados</th>
+              <td colspan="2">Solo recogida de equipos, de 10:00 a 13:00</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="opiniones">
+        <h2>Opiniones de clientes</h2>
+        <div class="opiniones">
+          <figure class="opinion">
+            <blockquote>
+              <p>Me recuperaron las fotos de un disco que daba por perdido. Rápidos y claros con el precio.</p>
+            </blockquote>
+            <figcaption>— Lucía, <cite>clienta desde 2024</cite></figcaption>
+          </figure>
+          <figure class="opinion">
+            <blockquote>
+              <p>El cambio a SSD ha hecho que mi portátil de hace seis años parezca nuevo.</p>
+            </blockquote>
+            <figcaption>— Andrés, <cite>cliente desde 2025</cite></figcaption>
+          </figure>
+          <figure class="opinion">
+            <blockquote>
+              <p>Me configuraron la red de casa y me explicaron todo sin tecnicismos.</p>
+            </blockquote>
+            <figcaption>— Marta, <cite>clienta desde 2026</cite></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="pregunta">
+        <h2>¿No encuentras tu respuesta?</h2>
+        <!-- action="#": aún no hay servidor que procese el formulario -->
+        <form action="#" method="post">
+          <p>
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" required autocomplete="name">
+          </p>
+          <p>
+            <label for="correo">Correo electrónico</label>
+            <input type="email" id="correo" name="correo" required autocomplete="email">
+          </p>
+          <p>
+            <label for="tema">Tema de la pregunta</label>
+            <select id="tema" name="tema">
+              <option value="reparaciones">Reparaciones</option>
+              <option value="presupuestos">Presupuestos y pago</option>
+              <option value="recogida">Recogida a domicilio</option>
+              <option value="otro">Otro</option>
+            </select>
+          </p>
+          <fieldset>
+            <legend>¿Ya eres cliente?</legend>
+            <input type="radio" id="cliente-si" name="cliente" value="si" required>
+            <label for="cliente-si">Sí</label>
+            <input type="radio" id="cliente-no" name="cliente" value="no">
+            <label for="cliente-no">No</label>
+          </fieldset>
+          <p>
+            <label for="mensaje">Tu pregunta (entre 20 y 500 caracteres)</label>
+            <textarea id="mensaje" name="mensaje" rows="5" minlength="20" maxlength="500" required></textarea>
+          </p>
+          <p>
+            <input type="checkbox" id="privacidad" name="privacidad" required>
+            <label for="privacidad">He leído y acepto el <a href="aviso-legal.html">aviso legal y la política de privacidad</a>.</label>
+          </p>
+          <p><button type="submit">Enviar pregunta</button></p>
+        </form>
+      </section>
+
+      <p class="volver"><a href="#arriba">Volver arriba</a></p>
+    </div>
+  </main>
+
+  <aside>
+    <h2>Horario</h2>
+    <p>De lunes a viernes, de 9:30 a 14:00 y de 17:00 a 20:00.</p>
+    <p>
+      <a href="noticias.xml" type="application/rss+xml">Suscríbete a nuestras noticias (RSS)</a>
+    </p>
+    <p>
+      Consejos de seguridad para tus equipos en la
+      <a href="https://www.incibe.es/ciudadania" target="_blank" rel="noopener">Oficina de Seguridad del Internauta (se abre en una pestaña nueva)</a>.
+    </p>
+  </aside>
+
+  <footer>
+    <address>
+      TecnoTaller Turia · Calle del Ejemplo, 12 · 46000 València<br>
+      <a href="mailto:hola@tecnotaller.example">hola@tecnotaller.example</a>
+    </address>
+    <p><a href="aviso-legal.html">Aviso legal y privacidad</a></p>
+    <p><small>© 2026 TecnoTaller Turia. Entidad ficticia creada para la práctica.</small></p>
+  </footer>
+
+</body>
+</html>

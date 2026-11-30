@@ -135,6 +135,10 @@ const sidebarRA31: DefaultTheme.SidebarItem[] = [
     collapsed: true,
     items: [
       { text: 'Solución P1', link: '/ejercicios/soluciones/p1-solucion' },
+      { text: 'Solución P2', link: '/ejercicios/soluciones/p2-solucion' },
+      { text: 'Solución P3', link: '/ejercicios/soluciones/p3-solucion' },
+      { text: 'Simulacro · parte B', link: '/ejercicios/soluciones/simulacro-parte-b' },
+      { text: 'Examen · parte B', link: '/ejercicios/soluciones/examen-parte-b' },
     ]
   },
 ]
@@ -229,6 +233,15 @@ const sidebarRA5: DefaultTheme.SidebarItem[] = [
       { text: 'P1 · Cómo viaja una página web', link: '/ejercicios/p1-como-viaja-web' },
       { text: 'P2 · Servidor web propio', link: '/ejercicios/p2-servidor-web' },
       { text: 'P3 · Webmail y calendario', link: '/ejercicios/p3-webmail-calendario' },
+    ]
+  },
+  {
+    text: '🔑 Soluciones',
+    collapsed: true,
+    items: [
+      { text: 'Solución P1', link: '/ejercicios/soluciones/p1-solucion' },
+      { text: 'Solución P2', link: '/ejercicios/soluciones/p2-solucion' },
+      { text: 'Solución P3', link: '/ejercicios/soluciones/p3-solucion' },
     ]
   },
 ]

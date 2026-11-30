@@ -58,3 +58,7 @@ Esta práctica trabaja los **contenidos básicos** de Internet y servidores web,
 | 0 | 1 | 2 | 3 | 4 |
 |---|---|---|---|---|
 | No entregado | Práctica incompleta o con respuestas incorrectas | Servidor con host virtual, HTTPS, página dinámica con BD, Windows documentado y análisis de registros | Además justifica las respuestas y decisiones | Además es coherente con el resto del proyecto y está bien comunicada |
+
+::: tip-box Solución modelo
+Ya puedes consultar la [solución de la P2](./soluciones/p2-solucion) para comparar con tu entrega.
+:::

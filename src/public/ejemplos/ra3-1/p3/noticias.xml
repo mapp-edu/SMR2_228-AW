@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Canal RSS 2.0 con las noticias de la portada.
+     Sustituye la URL base por la de tu publicación. -->
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Noticias de TecnoTaller Turia</title>
+    <link>https://usuario.github.io/tecnotaller-turia/</link>
+    <description>Novedades, horarios y campañas del taller.</description>
+    <language>es-es</language>
+    <lastBuildDate>Tue, 20 Oct 2026 09:00:00 +0200</lastBuildDate>
+    <atom:link href="https://usuario.github.io/tecnotaller-turia/noticias.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Campaña de limpieza interior</title>
+      <link>https://usuario.github.io/tecnotaller-turia/#novedades</link>
+      <guid isPermaLink="false">tecnotaller-2026-10-20-limpieza</guid>
+      <pubDate>Tue, 20 Oct 2026 09:00:00 +0200</pubDate>
+      <description>Hasta el 30 de noviembre, la limpieza interior y el cambio de pasta térmica cuestan 25 euros.</description>
+    </item>
+
+    <item>
+      <title>Fin del soporte de un sistema operativo muy usado</title>
+      <link>https://usuario.github.io/tecnotaller-turia/#novedades</link>
+      <guid isPermaLink="false">tecnotaller-2026-10-01-soporte</guid>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 +0200</pubDate>
+      <description>Te ayudamos a actualizar o a migrar tu equipo sin perder datos.</description>
+    </item>
+
+    <item>
+      <title>Ampliamos el horario de recogida</title>
+      <link>https://usuario.github.io/tecnotaller-turia/#novedades</link>
+      <guid isPermaLink="false">tecnotaller-2026-09-15-horario</guid>
+      <pubDate>Tue, 15 Sep 2026 09:00:00 +0200</pubDate>
+      <description>A partir de octubre puedes recoger tu equipo hasta las 20:00 de lunes a viernes.</description>
+    </item>
+  </channel>
+</rss>

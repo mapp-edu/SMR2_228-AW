@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<!-- =============================================================
+     PLANTILLA del sitio TecnoTaller Turia (P2 · tarea 3)
+
+     Cómo usarla para crear una página nueva:
+       1. Copia este fichero con el nombre de la página
+          (minúsculas, sin tildes ni espacios: servicios.html).
+       2. Cambia SOLO los bloques marcados con  ✏️ CONTENIDO VARIABLE.
+       3. En el menú, pon aria-current="page" en el enlace de la
+          página actual (así se marca en el menú y lo anuncian
+          los lectores de pantalla).
+       4. No toques la cabecera, el menú ni el pie: son comunes a
+          todo el sitio. Si cambian, se cambian en todas las páginas.
+     ============================================================= -->
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ✏️ CONTENIDO VARIABLE: título (≈60 caracteres) y descripción (≈150) -->
+  <title>Título de la página · TecnoTaller Turia</title>
+  <meta name="description" content="Descripción breve y única de esta página.">
+
+  <!-- COMÚN: icono, fuente web y hoja de estilo del sitio -->
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,700;1,400&amp;display=swap">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- COMÚN: cabecera -->
+  <header>
+    <a href="index.html">
+      <img src="img/logo.svg" alt="TecnoTaller Turia, ir a la página de inicio" width="64" height="64">
+    </a>
+    <!-- ✏️ CONTENIDO VARIABLE: h1 propio de la página (solo uno) -->
+    <h1>Título principal de la página</h1>
+    <p class="lema">Reparamos tu ordenador sin sorpresas en la factura.</p>
+  </header>
+
+  <!-- COMÚN: menú. Mueve aria-current="page" al enlace de la página actual -->
+  <nav aria-label="Menú principal">
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="servicios.html">Servicios</a></li>
+      <li><a href="galeria.html">Galería</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- ✏️ CONTENIDO VARIABLE: una o más section con su h2 -->
+    <section>
+      <h2>Título de la sección</h2>
+      <p>Contenido de la sección.</p>
+    </section>
+
+    <!-- ✏️ OPCIONAL: tarjetas. Si hay varias, dentro de
+         <section id="novedades"> se colocan solas en rejilla -->
+  </main>
+
+  <!-- ✏️ CONTENIDO VARIABLE (opcional): información complementaria -->
+  <aside>
+    <h2>Horario</h2>
+    <p>De lunes a viernes, de 9:30 a 14:00 y de 17:00 a 20:00.</p>
+  </aside>
+
+  <!-- COMÚN: pie -->
+  <footer>
+    <address>
+      TecnoTaller Turia · Calle del Ejemplo, 12 · 46000 València<br>
+      <a href="mailto:hola@tecnotaller.example">hola@tecnotaller.example</a>
+    </address>
+    <p><a href="aviso-legal.html">Aviso legal y privacidad</a></p>
+    <p><small>© 2026 TecnoTaller Turia. Entidad ficticia creada para la práctica.</small></p>
+  </footer>
+
+</body>
+</html>

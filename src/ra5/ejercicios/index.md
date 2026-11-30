@@ -22,6 +22,14 @@ Los criterios de evaluación del RA5 se centran en las aplicaciones web de escri
 El [simulacro de examen del RA3.1 y el RA5](/ra3-1/ejercicios/simulacro) incluye 10 preguntas tipo test de esta unidad.
 :::
 
+## Soluciones
+
+| Práctica | Solución |
+|----------|----------|
+| P1 · Cómo viaja una página web | [Solución P1](./soluciones/p1-solucion) |
+| P2 · Servidor web propio | [Solución P2](./soluciones/p2-solucion) |
+| P3 · Webmail y calendario | [Solución P3](./soluciones/p3-solucion) |
+
 ## Cómo se evalúa
 
 | Nivel | Descripción | Nota |

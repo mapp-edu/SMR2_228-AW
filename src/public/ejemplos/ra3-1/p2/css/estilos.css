@@ -1,0 +1,443 @@
+/* =============================================================
+   TecnoTaller Turia · Hoja de estilo principal (P2 · solución)
+   Orden del fichero (de lo general a lo particular):
+     1. Variables (paleta y tipografía)
+     2. Reinicio y base
+     3. Maquetación general con Grid
+     4. Cabecera y menú (Flexbox)
+     5. Contenido: tipografía, enlaces, figuras
+     6. Tarjetas (modelo de caja)
+     7. Tablas
+     8. Formularios
+     9. Pie y aside
+    10. Diseño adaptable (media queries)
+    11. Impresión
+   ============================================================= */
+
+/* ---------- 1. Variables ---------- */
+:root {
+  /* Paleta: 60 % fondo claro, 30 % azul petróleo, 10 % ámbar de acento */
+  --color-fondo:      #F4F7F6;  /* fondo general                       */
+  --color-superficie: #FFFFFF;  /* tarjetas, tabla, formulario         */
+  --color-texto:      #1F2A30;  /* texto: 13,6:1 sobre el fondo        */
+  --color-primario:   #0B4F6C;  /* cabecera, menú, títulos (8,3:1)     */
+  --color-secundario: #4A6470;  /* textos de apoyo, bordes (5,8:1)     */
+  --color-acento:     #F2A541;  /* botones y foco; texto oscuro encima */
+  --color-suave:      #E3ECEF;  /* filas alternas, fondos de apoyo     */
+
+  /* Tipografía: fuente web sin remates con alternativas del sistema */
+  --fuente-base: "Noto Sans", "Segoe UI", Roboto, Arial, sans-serif;
+  --tamano-base: 1rem;          /* 16 px por defecto del navegador */
+  --interlineado: 1.6;
+
+  /* Medidas reutilizables */
+  --radio: 0.5rem;
+  --espacio: 1rem;
+  --sombra: 0 2px 6px rgba(31, 42, 48, 0.15);
+}
+
+/* ---------- 2. Reinicio y base ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;       /* el ancho incluye padding y borde */
+}
+
+body {                          /* selector de etiqueta */
+  margin: 0 auto;
+  max-width: 72rem;
+  font-family: var(--fuente-base);
+  font-size: var(--tamano-base);
+  line-height: var(--interlineado);
+  color: var(--color-texto);
+  background-color: var(--color-fondo);
+}
+
+img,
+video {
+  max-width: 100%;              /* nunca más anchas que su contenedor */
+  height: auto;
+}
+
+h1, h2, h3 {
+  line-height: 1.2;
+  color: var(--color-primario);
+}
+
+/* ---------- 3. Maquetación general con Grid ---------- */
+/* Móvil primero: una sola columna, las zonas se apilan */
+body {
+  display: grid;
+  /* minmax(0, 1fr): sin el 0, la columna nunca encoge por debajo
+     de su contenido más ancho y en móvil aparece scroll lateral */
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas:
+    "cabecera"
+    "menu"
+    "principal"
+    "lateral"
+    "pie";
+  gap: var(--espacio);
+}
+
+body > header { grid-area: cabecera; }   /* selector de hijo directo */
+body > nav    { grid-area: menu; }
+main          { grid-area: principal; }
+body > aside  { grid-area: lateral; }
+body > footer { grid-area: pie; }
+
+main,
+body > aside {
+  padding: 0 var(--espacio);
+}
+
+/* ---------- 4. Cabecera y menú con Flexbox ---------- */
+body > header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--espacio);
+  padding: var(--espacio);
+  background-color: var(--color-primario);
+  color: #FFFFFF;
+}
+
+body > header h1 {              /* selector descendiente */
+  margin: 0;
+  color: #FFFFFF;
+  font-size: clamp(1.6rem, 4vw, 2.4rem);
+}
+
+.lema {                         /* selector de clase */
+  margin: 0;
+  flex-basis: 100%;
+  font-style: italic;
+}
+
+nav ul {
+  display: flex;                /* menú horizontal */
+  flex-wrap: wrap;              /* en móvil, si no cabe, baja de línea */
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0.5rem;
+  list-style: none;
+  background-color: var(--color-suave);
+}
+
+nav a {
+  display: block;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radio);
+  color: var(--color-primario);
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.25s ease, color 0.25s ease;   /* transición */
+}
+
+/* Página actual: la plantilla marca su enlace con aria-current="page" */
+nav a[aria-current="page"],
+nav a:hover,
+nav a:focus-visible {
+  background-color: var(--color-primario);
+  color: #FFFFFF;
+}
+
+/* ---------- 5. Contenido: enlaces, figuras, citas ---------- */
+a {
+  color: var(--color-primario);
+  text-underline-offset: 0.2em;
+}
+
+a:hover {                       /* pseudoclase */
+  text-decoration-thickness: 3px;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--color-acento);   /* foco siempre visible */
+  outline-offset: 2px;
+}
+
+/* Selector de atributo + pseudoelemento: marca los enlaces externos */
+a[target="_blank"]::after {
+  content: " ↗";
+}
+
+/* Selector de atributo: enlaces de descarga con un icono delante */
+a[download]::before {
+  content: "⬇ ";
+}
+
+figure {
+  margin: var(--espacio) 0;
+}
+
+figcaption {
+  font-size: 0.9rem;
+  color: var(--color-secundario);
+}
+
+blockquote {
+  margin: var(--espacio) 0;
+  padding: 0.5rem var(--espacio);
+  border-left: 4px solid var(--color-acento);
+  background-color: var(--color-suave);
+  font-style: italic;
+}
+
+abbr[title] {
+  text-decoration: underline dotted;
+  cursor: help;
+}
+
+dt {
+  font-weight: 700;
+}
+
+dd {
+  margin: 0 0 0.5rem 1rem;
+}
+
+/* ---------- 6. Tarjetas: modelo de caja ---------- */
+#novedades {                    /* selector de id */
+  display: flex;                /* las tarjetas se reparten la fila */
+  flex-wrap: wrap;
+  gap: var(--espacio);
+}
+
+#novedades > h2 {
+  flex-basis: 100%;             /* el título ocupa una fila entera */
+}
+
+#novedades > article {
+  flex: 1 1 16rem;              /* crece, encoge y parte de 16rem */
+}
+
+article {
+  padding: 1.25rem;                                 /* relleno interior */
+  border: 1px solid var(--color-suave);             /* borde            */
+  border-top: 6px solid var(--color-primario);
+  border-radius: var(--radio);                      /* esquinas         */
+  background-color: var(--color-superficie);
+  box-shadow: var(--sombra);                        /* sombra           */
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+article:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(31, 42, 48, 0.2);
+}
+
+article h3 {
+  margin-top: 0;
+}
+
+/* Fecha de publicación: primer párrafo de cada tarjeta */
+article > p:first-of-type {
+  font-size: 0.9rem;
+  color: var(--color-secundario);
+}
+
+/* ---------- 7. Tablas ---------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--color-superficie);
+}
+
+caption {
+  padding: 0.5rem;
+  font-weight: 700;
+  text-align: left;
+}
+
+th,
+td {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--color-suave);
+  text-align: left;
+  vertical-align: top;
+}
+
+thead th {
+  background-color: var(--color-primario);
+  color: #FFFFFF;
+}
+
+tbody tr:nth-child(even) {      /* filas alternas */
+  background-color: var(--color-suave);
+}
+
+/* ---------- 8. Formularios ---------- */
+form {
+  padding: var(--espacio);
+  border-radius: var(--radio);
+  background-color: var(--color-superficie);
+  box-shadow: var(--sombra);
+}
+
+fieldset {
+  min-width: 0;                 /* por defecto un fieldset no encoge */
+  margin: 0 0 var(--espacio);
+  border: 1px solid var(--color-secundario);
+  border-radius: var(--radio);
+}
+
+legend {
+  padding: 0 0.5rem;
+  font-weight: 700;
+  color: var(--color-primario);
+}
+
+label {
+  display: inline-block;
+  margin-bottom: 0.25rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+select,
+textarea {
+  display: block;
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid var(--color-secundario);
+  border-radius: var(--radio);
+  font: inherit;
+}
+
+/* Validación nativa: borde rojo solo cuando el usuario ya ha escrito */
+input:user-invalid,
+select:user-invalid {
+  border: 2px solid #B3261E;
+}
+
+button {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: var(--radio);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button[type="submit"] {
+  background-color: var(--color-acento);
+  color: var(--color-texto);    /* texto oscuro sobre ámbar: 7,1:1 */
+}
+
+button[type="reset"] {
+  background-color: var(--color-suave);
+  color: var(--color-texto);
+}
+
+/* ---------- 9. Aside y pie ---------- */
+body > aside {
+  align-self: start;
+  padding: var(--espacio);
+  border-radius: var(--radio);
+  background-color: var(--color-suave);
+}
+
+body > footer {
+  padding: var(--espacio);
+  background-color: var(--color-primario);
+  color: #FFFFFF;
+}
+
+body > footer a {
+  color: #FFFFFF;
+}
+
+address {
+  font-style: normal;
+}
+
+/* ---------- 10. Diseño adaptable ---------- */
+/* Móviles estrechos: la tabla de 4 columnas necesita menos relleno */
+@media (max-width: 30rem) {
+  table {
+    font-size: 0.875rem;
+  }
+
+  th,
+  td {
+    padding: 0.4rem;
+    hyphens: auto;
+  }
+}
+
+/* A partir de 768 px (tableta): dos columnas, contenido + lateral */
+@media (min-width: 768px) {
+  body {
+    grid-template-columns: minmax(0, 1fr) 18rem;
+    grid-template-areas:
+      "cabecera  cabecera"
+      "menu      menu"
+      "principal lateral"
+      "pie       pie";
+  }
+
+  nav ul {
+    justify-content: flex-start;
+  }
+
+  body > aside {
+    position: sticky;           /* el lateral acompaña al desplazarse */
+    top: var(--espacio);
+    margin-right: var(--espacio);
+  }
+}
+
+/* Respeta a quien pide menos movimiento en su sistema */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
+
+/* ---------- 11. Impresión ---------- */
+@media print {
+  body {
+    display: block;
+    max-width: none;
+    background: #FFFFFF;
+    color: #000000;
+    font-size: 11pt;
+  }
+
+  nav,
+  video,
+  form,
+  body > aside {
+    display: none;              /* lo que no sirve en papel */
+  }
+
+  body > header,
+  body > footer {
+    background: none;
+    color: #000000;
+  }
+
+  body > header h1,
+  body > footer a {
+    color: #000000;
+  }
+
+  article {
+    box-shadow: none;
+    break-inside: avoid;        /* no partir una tarjeta entre páginas */
+  }
+
+  /* En papel no se puede hacer clic: se imprime la dirección */
+  a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.85em;
+  }
+}

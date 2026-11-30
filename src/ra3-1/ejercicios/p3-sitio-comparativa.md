@@ -52,3 +52,7 @@ ZIP del sitio (o enlace publicado) + PDF con las tablas de las tareas 2 y 3, el 
 | **d)** Semejanzas y diferencias entre HTML y HTML5 | No entregado | Análisis superficial o reescritura incorrecta | Análisis de la página antigua, reescritura en HTML5 y tabla de 8+ diferencias y semejanzas | Además explica qué ventajas aporta cada cambio | Además la comparativa es rigurosa y está bien presentada (código antiguo y nuevo enfrentados) |
 | **g)** Aplicación de hojas de estilo CSS | No entregado | Páginas con estilos distintos o rotos | 4 páginas con la misma hoja de estilo, adaptables y validadas | Además justifica la organización del CSS para todo el sitio | Además el sitio es coherente, accesible y está publicado |
 | **e)** Herramientas de creación de documentos web | No entregado | Sin validar o sin publicar | Validación de las 4 páginas y publicación | Además documenta el proceso de publicación | Además el flujo de trabajo (edición, validación, publicación) está bien explicado |
+
+::: tip-box Solución modelo
+Ya puedes consultar la [solución de la P3](./soluciones/p3-solucion) para comparar con tu entrega.
+:::

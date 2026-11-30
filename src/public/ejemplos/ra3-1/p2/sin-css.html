@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<!-- ===========================================================
+     P2 · Tarea 1 · Versión con estilos EN LÍNEA (para comparar)
+     Entidad ficticia: TecnoTaller Turia (taller de reparación
+     de ordenadores en València).
+     Tres elementos con atributo style: body, h1 y nav.
+     Atributos de presentación como bgcolor o align NO se usan:
+     HTML5 los declara obsoletos y el validador los marca como error.
+     =========================================================== -->
+<html lang="es">
+<head>
+  <!-- Codificación de caracteres: siempre la primera línea del head -->
+  <meta charset="UTF-8">
+  <!-- Ajusta el ancho al dispositivo (imprescindible en móvil) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Título de la pestaña, de los marcadores y de los buscadores -->
+  <title>TecnoTaller Turia · Reparación de ordenadores en València</title>
+  <!-- Resumen que muestran los buscadores bajo el título -->
+  <meta name="description" content="Taller de reparación y mantenimiento de ordenadores, portátiles y redes domésticas en València. Diagnóstico gratuito y presupuesto sin compromiso.">
+  <meta name="author" content="TecnoTaller Turia">
+  <!-- Icono de la pestaña (favicon) en formato vectorial -->
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+</head>
+<body style="background-color: #F4F7F6; color: #1F2A30; font-family: Arial, sans-serif;">
+
+  <!-- ====== CABECERA: logotipo y nombre del sitio ====== -->
+  <header id="inicio">
+    <a href="index.html">
+      <img src="img/logo.svg" alt="Logotipo de TecnoTaller Turia" width="64" height="64">
+    </a>
+    <h1 style="color: #0B4F6C; text-align: center; font-size: 2.4rem;">TecnoTaller Turia</h1>
+    <p>Reparamos tu ordenador sin sorpresas en la factura.</p>
+  </header>
+
+  <!-- ====== NAVEGACIÓN PRINCIPAL (anclas internas a las secciones) ====== -->
+  <nav aria-label="Menú principal" style="background-color: #E3ECEF; padding: 0.5rem; text-align: center;">
+    <ul>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#tarifas">Tarifas</a></li>
+      <li><a href="#novedades">Novedades</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- ====== CONTENIDO PRINCIPAL (único main del documento) ====== -->
+  <main>
+
+    <!-- ·········· SECCIÓN 1: servicios ·········· -->
+    <section id="servicios">
+      <h2>Nuestros servicios</h2>
+      <p>
+        Somos un taller de barrio con <strong>más de diez años de experiencia</strong>.
+        Trabajamos con equipos de sobremesa, portátiles y pequeñas redes de casa o de oficina,
+        y siempre te damos el presupuesto <em>antes</em> de tocar nada.
+      </p>
+
+      <!-- Lista desordenada: el orden de los servicios no importa -->
+      <ul>
+        <li>Diagnóstico y reparación de averías de hardware.</li>
+        <li>Sustitución de discos duros por unidades <abbr title="Solid State Drive, unidad de estado sólido">SSD</abbr>.</li>
+        <li>Instalación de sistemas operativos y copias de seguridad.</li>
+        <li>Configuración de redes <abbr title="Wireless Fidelity, red inalámbrica">Wi-Fi</abbr> y routers.</li>
+        <li>Eliminación de virus y limpieza de software no deseado.</li>
+      </ul>
+
+      <!-- Imagen con pie de foto: figure + figcaption -->
+      <figure>
+        <img src="img/taller.svg"
+             alt="Portátil abierto en la mesa del taller, junto a un destornillador y una unidad SSD"
+             width="640" height="360">
+        <figcaption>Nuestra mesa de trabajo: cada equipo se etiqueta y se registra al entrar.</figcaption>
+      </figure>
+
+      <!-- Vídeo nativo HTML5 con subtítulos (track) y texto alternativo -->
+      <h3>Conoce el taller en 10 segundos</h3>
+      <video controls width="640" height="360" preload="metadata" poster="img/poster.svg">
+        <source src="media/presentacion.mp4" type="video/mp4">
+        <track kind="captions" src="media/presentacion.vtt" srclang="es" label="Español" default>
+        Tu navegador no puede reproducir el vídeo.
+        <a href="media/presentacion.mp4">Descárgalo aquí</a>.
+      </video>
+
+      <!-- Lista de definiciones: términos y su explicación -->
+      <h3>Pequeño glosario</h3>
+      <dl>
+        <dt>Diagnóstico</dt>
+        <dd>Revisión del equipo para localizar la avería. En nuestro taller es gratuita.</dd>
+        <dt>Clonado de disco</dt>
+        <dd>Copia exacta de un disco en otro, con el sistema y los datos, para no reinstalar nada.</dd>
+        <dt>Pasta térmica</dt>
+        <dd>Compuesto que mejora la transferencia de calor entre el procesador y el disipador.</dd>
+      </dl>
+    </section>
+
+    <!-- ·········· SECCIÓN 2: tarifas y forma de trabajo ·········· -->
+    <section id="tarifas">
+      <h2>Tarifas y forma de trabajo</h2>
+
+      <!-- Tabla de datos (no de maquetación) con título, cabecera y cuerpo -->
+      <table>
+        <caption>Tarifas orientativas 2026 (IVA incluido)</caption>
+        <thead>
+          <tr>
+            <th scope="col">Servicio</th>
+            <th scope="col">Equipo</th>
+            <th scope="col">Precio</th>
+            <th scope="col">Plazo</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <!-- Celda combinada verticalmente: el servicio abarca dos filas -->
+            <th scope="row" rowspan="2">Cambio a SSD con clonado</th>
+            <td>Sobremesa</td>
+            <td>45 €</td>
+            <td>24 h</td>
+          </tr>
+          <tr>
+            <td>Portátil</td>
+            <td>55 €</td>
+            <td>48 h</td>
+          </tr>
+          <tr>
+            <th scope="row">Limpieza de virus</th>
+            <td>Cualquiera</td>
+            <td>35 €</td>
+            <td>24 h</td>
+          </tr>
+          <tr>
+            <th scope="row">Diagnóstico</th>
+            <!-- Celda combinada horizontalmente: ocupa dos columnas -->
+            <td colspan="2">Gratuito si aceptas el presupuesto</td>
+            <td>En el momento</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- Lista ordenada: aquí el orden de los pasos sí importa -->
+      <h3>Cómo trabajamos</h3>
+      <ol>
+        <li>Recibimos el equipo y te damos un resguardo con su número.</li>
+        <li>Hacemos el diagnóstico y te enviamos el presupuesto.</li>
+        <li>Si lo aceptas, reparamos y probamos el equipo.</li>
+        <li>Te avisamos para que lo recojas.</li>
+      </ol>
+
+      <p>
+        <!-- Enlace de descarga: el atributo download sugiere guardar el fichero -->
+        <a href="docs/tarifas.pdf" download="tarifas-tecnotaller-turia.pdf">Descarga las tarifas completas (PDF, 2 KB)</a>
+      </p>
+    </section>
+
+    <!-- ·········· SECCIÓN 3: novedades con dos artículos independientes ·········· -->
+    <section id="novedades">
+      <h2>Novedades</h2>
+
+      <article>
+        <h3>Ampliamos el horario de recogida</h3>
+        <p>
+          Publicado el <time datetime="2026-09-15">15 de septiembre de 2026</time>.
+        </p>
+        <p>
+          A partir de octubre puedes recoger tu equipo <strong>hasta las 20:00</strong>
+          de lunes a viernes.
+        </p>
+      </article>
+
+      <article>
+        <h3>Fin del soporte de un sistema operativo muy usado</h3>
+        <p>
+          Publicado el <time datetime="2026-10-01">1 de octubre de 2026</time>.
+        </p>
+        <p>
+          Cuando un sistema deja de recibir <em>actualizaciones de seguridad</em>, cada fallo
+          nuevo queda sin corregir. Te ayudamos a actualizar o a migrar sin perder datos.
+        </p>
+        <!-- Cita en bloque con la fuente identificada -->
+        <blockquote>
+          <p>Un equipo sin actualizaciones es como una puerta sin cerradura: funciona, pero no protege.</p>
+        </blockquote>
+        <p>— <cite>Guía de mantenimiento de TecnoTaller Turia</cite>, edición 2026</p>
+      </article>
+    </section>
+
+    <!-- ·········· SECCIÓN 4: formulario de contacto ·········· -->
+    <section id="contacto">
+      <h2>Pide cita</h2>
+      <!-- action="#": aún no hay servidor que procese el formulario -->
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Tus datos</legend>
+
+          <p>
+            <label for="nombre">Nombre y apellidos</label>
+            <input type="text" id="nombre" name="nombre" required autocomplete="name">
+          </p>
+          <p>
+            <label for="correo">Correo electrónico</label>
+            <input type="email" id="correo" name="correo" required autocomplete="email">
+          </p>
+          <p>
+            <!-- pattern: 9 cifras empezando por 6, 7, 8 o 9 (teléfonos de España) -->
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" name="telefono" required
+                   pattern="[6-9][0-9]{8}" title="9 cifras, sin espacios. Ejemplo: 612345678"
+                   autocomplete="tel">
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Tu equipo</legend>
+
+          <p>
+            <label for="equipo">Tipo de equipo</label>
+            <select id="equipo" name="equipo" required>
+              <option value="">— Elige una opción —</option>
+              <option value="sobremesa">Ordenador de sobremesa</option>
+              <option value="portatil">Portátil</option>
+              <option value="router">Router o red doméstica</option>
+              <option value="otro">Otro</option>
+            </select>
+          </p>
+          <p>
+            <label for="fecha">Fecha preferida</label>
+            <input type="date" id="fecha" name="fecha" min="2026-10-01" required>
+          </p>
+
+          <!-- Grupo de botones de opción: mismo name, distinto value -->
+          <fieldset>
+            <legend>¿Dónde lo reparamos?</legend>
+            <input type="radio" id="en-taller" name="lugar" value="taller" checked>
+            <label for="en-taller">En el taller</label>
+            <input type="radio" id="domicilio" name="lugar" value="domicilio">
+            <label for="domicilio">A domicilio (+15 €)</label>
+          </fieldset>
+
+          <p>
+            <label for="averia">Describe la avería</label>
+            <textarea id="averia" name="averia" rows="4" cols="40" maxlength="500"></textarea>
+          </p>
+        </fieldset>
+
+        <p>
+          <input type="checkbox" id="privacidad" name="privacidad" required>
+          <label for="privacidad">He leído y acepto la <a href="aviso-legal.html">política de privacidad</a></label>
+        </p>
+        <p>
+          <button type="submit">Enviar solicitud</button>
+          <button type="reset">Borrar</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <!-- ====== CONTENIDO COMPLEMENTARIO ====== -->
+  <aside>
+    <h2>Horario y consejos</h2>
+    <p>De lunes a viernes, de 9:30 a 14:00 y de 17:00 a 20:00.</p>
+    <p>
+      ¿Quieres revisar tú mismo la seguridad de tu equipo? Consulta los consejos de la
+      <!-- Enlace absoluto a otro sitio, en nueva pestaña y sin acceso a window.opener -->
+      <a href="https://www.incibe.es/ciudadania" target="_blank" rel="noopener">Oficina de Seguridad del Internauta (se abre en una pestaña nueva)</a>.
+    </p>
+  </aside>
+
+  <!-- ====== PIE DE PÁGINA ====== -->
+  <footer>
+    <address>
+      TecnoTaller Turia · Calle del Ejemplo, 12 · 46000 València<br>
+      <a href="mailto:hola@tecnotaller.example?subject=Consulta%20desde%20la%20web">hola@tecnotaller.example</a>
+    </address>
+    <p>
+      <a href="aviso-legal.html">Aviso legal y privacidad</a> ·
+      <a href="#inicio">Volver arriba</a>
+    </p>
+    <p><small>© 2026 TecnoTaller Turia. Entidad ficticia creada para la práctica.</small></p>
+  </footer>
+
+</body>
+</html>

@@ -22,11 +22,15 @@ Cuando termines la P3, practica con el [simulacro de examen del RA3.1 y el RA5](
 
 ## Soluciones
 
-Se publican después de la fecha de entrega de cada práctica.
+Se publican después de la fecha de entrega de cada práctica. De las pruebas solo se publica la parte B (ejercicio práctico): el test se corrige en Aules.
 
 | Práctica | Solución |
 |----------|----------|
 | P1 · Documento HTML5 semántico | [Solución P1](./soluciones/p1-solucion) |
+| P2 · Hoja de estilo y plantilla | [Solución P2](./soluciones/p2-solucion) |
+| P3 · Mini sitio y comparativa | [Solución P3](./soluciones/p3-solucion) |
+| Simulacro de examen · parte B (práctica) | [Solución parte B del simulacro](./soluciones/simulacro-parte-b) |
+| Examen · parte B (práctica) | [Solución parte B del examen](./soluciones/examen-parte-b) |
 
 ::: tip-box Ejercicios guiados
 El apartado [6. Ampliación: HTML5 y CSS3 paso a paso](../contenidos/6-ampliacion-html5-css3) incluye dos ejercicios guiados (un blog y la página de un curso) que puedes hacer como entrenamiento antes de la P2.

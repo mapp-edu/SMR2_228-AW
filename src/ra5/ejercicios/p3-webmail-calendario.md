@@ -77,3 +77,7 @@ Documento PDF con las siete tareas, ficheros de configuración comentados, esque
 | **e)** Verificación del acceso al correo | No entregado | Menos de 7 pruebas o sin evidencias | 7+ pruebas con resultado esperado/obtenido, registros y cliente IMAP | Además explica cómo diagnostica los fallos encontrados | Además la tabla de pruebas es rigurosa y reutilizable |
 | **f)** Instalación del calendario web | No entregado | Calendario sin usuarios o sin funcionar | Nextcloud con Calendar, Tasks y Contacts, usuarios, envío de invitaciones y sincronización CalDAV | Además justifica la elección y la configuración | Además está integrado con el correo de forma coherente |
 | **g)** Prestaciones específicas (citas, tareas…) | No entregado | Menos de 8 prestaciones o sin evidencias | 8+ prestaciones demostradas en webmail y calendario | Además explica la utilidad de cada una para la organización | Además las prestaciones se presentan como una guía útil para el personal, clara y bien comunicada |
+
+::: tip-box Solución modelo
+Ya puedes consultar la [solución de la P3](./soluciones/p3-solucion) para comparar con tu entrega.
+:::

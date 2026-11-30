@@ -60,3 +60,7 @@ ZIP con el sitio + PDF con la comparativa de la tarea 1, explicación comentada 
 | **f)** Ventajas de las hojas de estilo | No entregado | Ventajas enumeradas sin comparar o menos de 5 | Comparativa en línea / externa realizada y 5+ ventajas identificadas | Además argumenta cada ventaja con datos de su propia comparativa | Además relaciona las ventajas con el mantenimiento real de un sitio (temas de un CMS) y lo comunica con claridad |
 | **g)** Aplicación de hojas de estilo CSS | No entregado | Faltan elementos esenciales (sin Grid/Flexbox o sin diseño adaptable) o el diseño no funciona | Todos los elementos pedidos funcionando en los tres tamaños | Además explica las decisiones de diseño (paleta, tipografía, puntos de ruptura) y la cascada | Además el diseño es coherente, accesible (contraste) y el CSS está ordenado y comentado |
 | **e)** Herramientas de creación de documentos web | No entregado | No valida o no prueba en distintos tamaños | Plantilla, pruebas en tres tamaños, validación y contraste | Además documenta los problemas encontrados con las DevTools y cómo los resolvió | Además la plantilla es realmente reutilizable y su uso está bien explicado |
+
+::: tip-box Solución modelo
+Ya puedes consultar la [solución de la P2](./soluciones/p2-solucion) para comparar con tu entrega.
+:::

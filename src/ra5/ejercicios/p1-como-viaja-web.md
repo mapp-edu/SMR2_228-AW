@@ -58,3 +58,7 @@ Esta práctica trabaja los **contenidos básicos** de Internet y servidores web,
 | 0 | 1 | 2 | 3 | 4 |
 |---|---|---|---|---|
 | No entregado | Práctica incompleta o con respuestas incorrectas | Las cuatro tareas completas y correctas, con capturas y respuesta al cliente | Además justifica las respuestas y decisiones | Además es coherente con el resto del proyecto y está bien comunicada |
+
+::: tip-box Solución modelo
+Ya puedes consultar la [solución de la P1](./soluciones/p1-solucion) para comparar con tu entrega.
+:::
