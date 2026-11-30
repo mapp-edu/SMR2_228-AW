@@ -128,6 +128,7 @@ const sidebarRA31: DefaultTheme.SidebarItem[] = [
       { text: 'P2 · Hoja de estilo y plantilla', link: '/ejercicios/p2-css-plantilla' },
       { text: 'P3 · Mini sitio y comparativa', link: '/ejercicios/p3-sitio-comparativa' },
       { text: '🧪 Simulacro de examen (RA3.1 y RA5)', link: '/ejercicios/simulacro' },
+      { text: '📝 Examen (RA3.1 y RA5)', link: '/ejercicios/examen' },
     ]
   },
   {

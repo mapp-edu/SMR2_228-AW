@@ -17,7 +17,7 @@ Las tres prácticas construyen, paso a paso, un **mini sitio web** para una empr
 | [P3 · Mini sitio y comparativa](./p3-sitio-comparativa) | Sitio de 4 páginas, lenguajes de marcas, HTML vs HTML5 | a, d, e, g |
 
 ::: info-box 🧪 Simulacro de examen
-Cuando termines la P3, practica con el [simulacro de examen del RA3.1 y el RA5](./simulacro): misma estructura, duración y criterios que el examen. Su parte práctica consiste en **modificar tu mini sitio de la P3**, así que tenlo a mano.
+Cuando termines la P3, practica con el [simulacro de examen del RA3.1 y el RA5](./simulacro): misma estructura, duración y criterios que el examen. Su parte práctica consiste en **modificar tu mini sitio de la P3**, así que tenlo a mano. El [enunciado del examen](./examen) sigue el mismo formato; su test se hace en Aules.
 :::
 
 ## Soluciones

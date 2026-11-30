@@ -12,7 +12,7 @@ pageClass: ejercicios-page
 <ExportPDF />
 
 ::: info-box Solución modelo
-Resolución de la **parte B (ejercicio práctico, 6 puntos)** del examen, hecha sobre el sitio modelo de la P3 (**TecnoTaller Turia**). Tú trabajaste sobre **tu propio sitio**, así que tu código será distinto: compara la **estructura**, el **uso de las etiquetas y del CSS** y las **justificaciones**, y revisa tu trabajo con la rúbrica del final.
+Resolución de la **parte B (ejercicio práctico, 6 puntos)** del [examen](../examen), hecha sobre el sitio modelo de la P3 (**TecnoTaller Turia**). Tú trabajaste sobre **tu propio sitio**, así que tu código será distinto: compara la **estructura**, el **uso de las etiquetas y del CSS** y las **justificaciones**, y revisa tu trabajo con la rúbrica del final.
 :::
 
 **Archivos del modelo:** [ver la página nueva (`faq.html`)](../../../ejemplos/ra3-1/examen/faq.html){target="_blank"} · [respuestas escritas (`respuestas.md`)](../../../ejemplos/ra3-1/examen/respuestas.md){target="_blank"} · [descargar el sitio completo en ZIP](../../../descargas/ra3-1/examen-parte-b-solucion.zip){download target="_self"} · [fragmento antiguo de la prueba](../../../descargas/ra3-1/examen-fragmento-antiguo.html){download target="_self"}
@@ -316,4 +316,4 @@ La nota de la prueba es la suma de la parte A (test, 4 puntos) y la parte B (6 p
 
 ---
 
-**Volver a:** [Índice de prácticas](../)
+**Volver a:** [Enunciado del examen](../examen) · [Índice de prácticas](../)

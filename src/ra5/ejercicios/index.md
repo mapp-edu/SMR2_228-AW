@@ -19,7 +19,7 @@ Los criterios de evaluación del RA5 se centran en las aplicaciones web de escri
 :::
 
 ::: info-box 🧪 Simulacro de examen
-El [simulacro de examen del RA3.1 y el RA5](/ra3-1/ejercicios/simulacro) incluye 10 preguntas tipo test de esta unidad.
+El [simulacro de examen del RA3.1 y el RA5](/ra3-1/ejercicios/simulacro) incluye 10 preguntas tipo test de esta unidad. El test del [examen](/ra3-1/ejercicios/examen) se hace en Aules.
 :::
 
 ## Soluciones
